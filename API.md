@@ -46,6 +46,18 @@ curl --request POST \
   --data '{"source": "BASE64STRING"}'
 ```
 
+```js
+{
+    "ID": 3,
+    "CreatedAt": "2018-11-15T04:23:15.4177913Z",
+    "UpdatedAt": "2018-11-15T04:23:15.4177913Z",
+    "DeletedAt": null,
+    "XID": "bfmf9crtqtp9bpmcn8j0",
+    "Userid": "hiroto",
+    "Url": "https:/s3-ap-northeast-1.amazonaws.com/ivy-west-winter/user-face-photos/bfmf9crtqtp9bpmcn8j0.jpg"
+}
+```
+
 # 写真アップロード
 ```
 curl --request POST \
