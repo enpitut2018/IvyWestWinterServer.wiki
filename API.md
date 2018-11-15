@@ -113,11 +113,6 @@ curl --request GET \
         "XID": "bfmf41btqtp9boqmv4ng",
         "Userid": "ivy",
         "Url": "https:/s3-ap-northeast-1.amazonaws.com/ivy-west-winter/upload-photos/bfmf41btqtp9boqmv4ng.jpg"
-    },
-    {
-        "ID": 4,
-        "CreatedAt": "2018-11-15T04:11:51.615349Z",
-        "UpdatedAt": "2018-11-15T04:11:51.615349Z",
-        "DeletedAt": null,
-        "XID": "bfm
+    }
+]
 ```
