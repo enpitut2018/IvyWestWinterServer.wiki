@@ -9,13 +9,7 @@ curl --request POST \
 
 ```js
 {
-    "ID": 0,
-    "CreatedAt": "0001-01-01T00:00:00Z",
-    "UpdatedAt": "0001-01-01T00:00:00Z",
-    "DeletedAt": null,
-    "Userid": "ivy",
-    "Password": "password",
-    "Token": "a735c3e8bc21cbe0f03e501a1529e0b4"
+    "message": "Success to create new user."
 }
 ```
 
