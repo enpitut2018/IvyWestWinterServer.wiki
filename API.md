@@ -68,13 +68,13 @@ curl --request POST \
 
 ```js
 {
-    "ID": 5,
-    "CreatedAt": "2018-11-15T04:13:15.2062504Z",
-    "UpdatedAt": "2018-11-15T04:13:15.2062504Z",
-    "DeletedAt": null,
-    "XID": "bfmf4mrtqtp9boqmv4p0",
-    "Userid": "ivy",
-    "Url": "https:/s3-ap-northeast-1.amazonaws.com/ivy-west-winter/upload-photos/bfmf4mrtqtp9boqmv4p0.jpg"
+    "userid": "ivy",
+    "url": "https://s3-ap-northeast-1.amazonaws.com/ivy-west-winter/upload-photos/bfudhurtqtp1rpmqpct0.jpg",
+    "downloadUserIds": [
+        "ivy",
+        "sekine",
+        "hiroto"
+    ]
 }
 ```
 
@@ -88,31 +88,8 @@ curl --request GET \
 ```js
 [
     {
-        "ID": 1,
-        "CreatedAt": "2018-11-15T03:34:12.055053Z",
-        "UpdatedAt": "2018-11-15T03:34:12.055053Z",
-        "DeletedAt": null,
-        "XID": "bfmeicjtqtp9adcqsqfg",
-        "Userid": "ivy",
-        "Url": "https:/s3-ap-northeast-1.amazonaws.com/ivy-west-winter/upload-photos/bfmeicjtqtp9adcqsqfg.jpg"
-    },
-    {
-        "ID": 2,
-        "CreatedAt": "2018-11-15T04:11:47.377473Z",
-        "UpdatedAt": "2018-11-15T04:11:47.377473Z",
-        "DeletedAt": null,
-        "XID": "bfmf40jtqtp9boqmv4n0",
-        "Userid": "ivy",
-        "Url": "https:/s3-ap-northeast-1.amazonaws.com/ivy-west-winter/upload-photos/bfmf40jtqtp9boqmv4n0.jpg"
-    },
-    {
-        "ID": 3,
-        "CreatedAt": "2018-11-15T04:11:49.152195Z",
-        "UpdatedAt": "2018-11-15T04:11:49.152195Z",
-        "DeletedAt": null,
-        "XID": "bfmf41btqtp9boqmv4ng",
-        "Userid": "ivy",
-        "Url": "https:/s3-ap-northeast-1.amazonaws.com/ivy-west-winter/upload-photos/bfmf41btqtp9boqmv4ng.jpg"
+        "userid": "ivy",
+        "url": "https://s3-ap-northeast-1.amazonaws.com/ivy-west-winter/upload-photos/bfudhurtqtp1rpmqpct0.jpg"
     }
 ]
 ```
